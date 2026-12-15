@@ -18,7 +18,7 @@ dependencies = [
     "numpy",
     "pandas",
     "PyYAML",
-    "xarray[io]",
+    "xarray[io,parallel]",
 ]
 
 [project.optional-dependencies]
